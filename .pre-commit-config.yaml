@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: resume-pdf
+        name: resume-pdf
+        entry: make pdf
+        language: system
+        files: '^resume\.html$'
+        pass_filenames: false
