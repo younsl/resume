@@ -1,0 +1,4 @@
+base_url = "https://younsl.github.io/resume"
+title = "Resume"
+compile_sass = false
+build_search_index = false

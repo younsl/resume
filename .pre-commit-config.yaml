@@ -5,5 +5,5 @@ repos:
         name: resume-pdf
         entry: make pdf
         language: system
-        files: '^resume\.html$'
+        files: '^templates/index\.html$'
         pass_filenames: false

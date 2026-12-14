@@ -292,7 +292,8 @@ h3 + .job-header {
   gap: 1em;
 }
 
-.resume-controls button {
+.resume-controls button,
+.resume-controls a {
   background: none;
   color: inherit;
   border: none;
@@ -302,7 +303,8 @@ h3 + .job-header {
   text-decoration: underline;
 }
 
-.resume-controls button:hover {
+.resume-controls button:hover,
+.resume-controls a:hover {
   opacity: 0.8;
 }
 
@@ -445,7 +447,7 @@ h3 + .job-header {
 <body>
   <div class="resume-controls no-print">
     <button id="lang-toggle" onclick="toggleLanguage()">EN</button>
-    <button onclick="window.print()">Export to PDF</button>
+    <a href="resume.pdf" download="resume.pdf">Download PDF</a>
   </div>
 
   <div class="resume-content">
